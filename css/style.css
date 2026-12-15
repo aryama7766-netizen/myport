@@ -1,0 +1,860 @@
+/* =========================================
+   ARYA M A - PORTFOLIO
+   NAVY BLUE & WHITE PROFESSIONAL THEME
+========================================= */
+
+
+/* =========================================
+   1. ROOT COLORS
+========================================= */
+
+:root {
+    --navy: #081b33;
+    --navy-dark: #061426;
+    --navy-light: #12365c;
+
+    --blue: #2563a6;
+    --blue-light: #eaf2fb;
+    --blue-soft: #dceafa;
+
+    --white: #ffffff;
+    --off-white: #f8fafc;
+
+    --text-dark: #10243c;
+    --text-muted: #61758c;
+
+    --border: #dce5ef;
+
+    --shadow: 0 8px 25px rgba(8, 27, 51, 0.08);
+    --shadow-hover: 0 15px 35px rgba(8, 27, 51, 0.15);
+}
+
+
+/* =========================================
+   2. GENERAL STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--white);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+a {
+    transition: all 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   3. NAVBAR
+========================================= */
+
+#mainNavbar {
+    background-color: var(--navy) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    padding: 16px 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: var(--white) !important;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+    color: #9dcaff !important;
+}
+
+.navbar-nav .nav-link {
+    color: #e5edf7 !important;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 13px !important;
+    position: relative;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #8fc5ff !important;
+}
+
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 13px;
+    width: 0;
+    height: 2px;
+    background-color: #8fc5ff;
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: calc(100% - 26px);
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    padding: 7px 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero-section {
+    min-height: 650px;
+    padding: 150px 0 100px;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(37, 99, 166, 0.35),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            var(--navy-dark),
+            var(--navy),
+            var(--navy-light)
+        ) !important;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-section h1 {
+    color: var(--white) !important;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.hero-section .text-royal {
+    color: #8fc5ff !important;
+    font-size: 17px;
+}
+
+.hero-section .text-slate,
+.hero-section .text-muted-slate {
+    color: #e6edf7 !important;
+}
+
+.hero-section .hero-summary {
+    color: #d1ddeb !important;
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 650px;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================================
+   5. HERO BUTTONS
+========================================= */
+
+.hero-section .btn-primary {
+    background-color: var(--white) !important;
+    color: var(--navy) !important;
+    border: 2px solid var(--white) !important;
+    border-radius: 7px;
+    padding: 13px 25px;
+}
+
+.hero-section .btn-primary:hover {
+    background-color: #dceafa !important;
+    border-color: #dceafa !important;
+    color: var(--navy-dark) !important;
+    transform: translateY(-3px);
+}
+
+.hero-section .btn-outline-secondary {
+    background-color: transparent !important;
+    border: 2px solid var(--white) !important;
+    color: var(--white) !important;
+    border-radius: 7px;
+    padding: 13px 25px;
+}
+
+.hero-section .btn-outline-secondary:hover {
+    background-color: var(--white) !important;
+    color: var(--navy) !important;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   6. HERO SOCIAL ICONS
+========================================= */
+
+.hero-social-link {
+    width: 45px;
+    height: 45px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--white) !important;
+    font-size: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.hero-social-link:hover {
+    background-color: var(--white);
+    color: var(--navy) !important;
+    border-color: var(--white);
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   7. PROFILE PHOTO FRAME
+========================================= */
+
+.profile-frame {
+    width: 100%;
+    max-width: 340px;
+    min-height: 340px;
+
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 2px solid rgba(255, 255, 255, 0.55);
+
+    border-radius: 20px !important;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+
+    transition: all 0.3s ease;
+}
+
+.profile-frame:hover {
+    transform: translateY(-6px);
+    border-color: #8fc5ff;
+}
+
+.hero-section .profile-frame i,
+.hero-section .profile-frame span {
+    color: var(--white) !important;
+}
+
+
+/* =========================================
+   8. COMMON SECTION STYLES
+========================================= */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.bg-white {
+    background-color: var(--white) !important;
+}
+
+.bg-alt {
+    background-color: var(--blue-light) !important;
+}
+
+.section-heading {
+    color: var(--navy) !important;
+    font-size: 30px;
+    font-weight: 800;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 55px;
+    height: 4px;
+
+    background-color: var(--blue);
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   9. TEXT COLORS
+========================================= */
+
+.text-slate {
+    color: var(--navy) !important;
+}
+
+.text-royal {
+    color: var(--blue) !important;
+}
+
+.text-muted-slate {
+    color: var(--text-muted) !important;
+}
+
+
+/* =========================================
+   10. ABOUT SECTION
+========================================= */
+
+#about {
+    background-color: var(--white) !important;
+}
+
+#about p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--text-muted);
+}
+
+
+/* =========================================
+   11. SKILLS SECTION
+========================================= */
+
+#skills {
+    scroll-margin-top: 100px;
+}
+
+#skills .portfolio-card {
+    background-color: var(--blue-light);
+}
+
+#skills h3 {
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   12. SKILL BADGES
+========================================= */
+
+.skill-pill {
+    background-color: var(--navy) !important;
+    color: var(--white) !important;
+
+    padding: 9px 13px;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    border: 1px solid var(--navy);
+    transition: all 0.3s ease;
+}
+
+.skill-pill:hover {
+    background-color: var(--blue) !important;
+    border-color: var(--blue);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   13. TRAINING & EDUCATION
+========================================= */
+
+#experience {
+    background-color: var(--white) !important;
+}
+
+#education {
+    scroll-margin-top: 100px;
+}
+
+#experience .portfolio-card {
+    border-left: 4px solid var(--blue);
+}
+
+#experience h3 {
+    color: var(--navy);
+}
+
+#experience ul {
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   14. PORTFOLIO CARDS
+========================================= */
+
+.portfolio-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+
+    border-radius: 14px;
+
+    box-shadow: var(--shadow);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-hover);
+    border-color: #a8c8eb;
+}
+
+
+/* =========================================
+   15. DATE BADGE
+========================================= */
+
+.date-badge {
+    background-color: var(--navy) !important;
+    color: var(--white) !important;
+
+    padding: 8px 13px;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   16. PROJECT SECTION
+========================================= */
+
+#projects {
+    background-color: var(--blue-light) !important;
+}
+
+#projects .portfolio-card {
+    background-color: var(--white);
+}
+
+.project-thumb {
+    min-height: 160px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dceafa,
+            #edf4fc
+        );
+
+    border-bottom: 1px solid var(--border);
+}
+
+.project-thumb i {
+    color: var(--navy) !important;
+    font-size: 55px !important;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover .project-thumb i {
+    transform: scale(1.12);
+}
+
+#projects h3 {
+    color: var(--navy);
+}
+
+#projects p {
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   17. PROJECT TECHNOLOGY TAGS
+========================================= */
+
+.tech-tag {
+    background-color: var(--blue-light) !important;
+    color: var(--navy) !important;
+
+    border: 1px solid #c9dced;
+
+    padding: 6px 10px;
+    border-radius: 5px;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   18. PROJECT LINKS
+========================================= */
+
+.project-link {
+    color: var(--navy) !important;
+    font-size: 13px;
+}
+
+.project-link:hover {
+    color: var(--blue) !important;
+}
+
+.project-link i {
+    color: var(--blue);
+}
+
+
+/* =========================================
+   19. CONTACT SECTION
+========================================= */
+
+#contact {
+    background-color: var(--white) !important;
+}
+
+#contact p {
+    line-height: 1.9;
+}
+
+#contact a {
+    color: var(--navy);
+}
+
+#contact a:hover {
+    color: var(--blue);
+}
+
+
+/* =========================================
+   20. CONTACT ICONS
+========================================= */
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--blue-light);
+    color: var(--navy);
+
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.contact-icon i {
+    color: var(--navy);
+}
+
+
+/* =========================================
+   21. CONTACT CARD
+========================================= */
+
+#contact .portfolio-card {
+    background-color: var(--blue-light);
+    border: 1px solid var(--border);
+}
+
+#contact h3 {
+    color: var(--navy);
+}
+
+
+/* =========================================
+   22. PRIMARY BUTTONS
+========================================= */
+
+.btn-primary {
+    background-color: var(--navy) !important;
+    border: 2px solid var(--navy) !important;
+    color: var(--white) !important;
+
+    font-weight: 600;
+    border-radius: 7px;
+}
+
+.btn-primary:hover {
+    background-color: var(--blue) !important;
+    border-color: var(--blue) !important;
+    color: var(--white) !important;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   23. SECONDARY BUTTONS
+========================================= */
+
+.btn-outline-secondary {
+    background-color: transparent !important;
+    border: 2px solid var(--navy) !important;
+    color: var(--navy) !important;
+
+    border-radius: 7px;
+}
+
+.btn-outline-secondary:hover {
+    background-color: var(--navy) !important;
+    color: var(--white) !important;
+}
+
+
+/* =========================================
+   24. FOOTER
+========================================= */
+
+.site-footer {
+    background-color: var(--navy-dark) !important;
+    color: var(--white) !important;
+
+    border-top: 3px solid var(--blue);
+}
+
+.site-footer p {
+    color: #d6e2f0 !important;
+}
+
+.footer-link {
+    color: #e6edf7 !important;
+    font-weight: 500;
+    margin: 0 5px;
+}
+
+.footer-link:hover {
+    color: #8fc5ff !important;
+}
+
+
+/* =========================================
+   25. FORM ELEMENTS
+========================================= */
+
+.form-control {
+    background-color: var(--white);
+    color: var(--navy);
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    padding: 11px 13px;
+}
+
+.form-control:focus {
+    background-color: var(--white);
+
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(37, 99, 166, 0.12);
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+
+/* =========================================
+   26. TEXT SELECTION
+========================================= */
+
+::selection {
+    background-color: var(--navy);
+    color: var(--white);
+}
+
+
+/* =========================================
+   27. SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #eaf2fb;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--navy-light);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--blue);
+}
+
+
+/* =========================================
+   28. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    #mainNavbar .navbar-collapse {
+        background-color: var(--navy);
+        padding: 15px 10px;
+        margin-top: 12px;
+        border-radius: 8px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 10px 12px !important;
+    }
+
+    .navbar-nav .nav-link::after {
+        display: none;
+    }
+
+    .hero-section {
+        padding: 130px 0 75px;
+        text-align: center;
+    }
+
+    .hero-section .hero-summary {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-section .d-flex {
+        justify-content: center;
+    }
+
+    .profile-frame {
+        max-width: 280px;
+        min-height: 280px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .hero-section {
+        padding: 120px 0 65px;
+        min-height: auto;
+    }
+
+    .hero-section h1 {
+        font-size: 36px;
+        letter-spacing: -1px;
+    }
+
+    .hero-section .hero-summary {
+        font-size: 14px;
+    }
+
+    .hero-section .btn {
+        font-size: 13px;
+        padding: 11px 17px;
+    }
+
+    .profile-frame {
+        max-width: 230px;
+        min-height: 230px;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .section-heading {
+        font-size: 25px;
+    }
+
+    .portfolio-card {
+        border-radius: 11px;
+    }
+
+    .date-badge {
+        font-size: 10px;
+    }
+
+    .site-footer {
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   29. ACCESSIBILITY
+========================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #8fc5ff;
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   END OF NAVY BLUE & WHITE THEME
+========================================= */
+/* About Profile Photo */
+
+.about-profile-photo {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 55%;
+    border: 4px solid #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(8, 27, 51, 0.16);
+    transition: transform 0.3s ease;
+}
+
+.about-profile-photo:hover {
+    transform: translateY(-5px);
+}
